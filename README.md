@@ -1,2 +1,2 @@
-# kim266simpson.wiki.zoho.com
+#stg-mcom-bff.alshaya.com
 Subdomain takeover
