@@ -1,0 +1,3 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_.alshaya.com	TRUE	/	TRUE	1798135215	__cf_bm	e1psQ_2k0cCmz0_2I0oydUbl45iqF1pt9GGQX8aLrCw-1798133414.8318555-1.0.1.1-D_rKrHNVU4D8xvDppYwNLau15lumOpd3qMYLwzHFm2R6EzJyIaj.WYSRnZArlaKG_tc0BKuVSAkvruSmc5VVrePZ8AqI2_KNbgFeZBxb6YaTjGM_uULMeLGdf7twNI2k
